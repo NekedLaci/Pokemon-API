@@ -1,0 +1,40 @@
+verekedős játék pokemon html
+
+- healt bar
+- attack damage
+- nyertes kiemelése
+- player 1,2 megtervezése hogy a pokemon választás működjön (játkos név)
+
+
+oldal megtervezése
+
+
+- felső bar rész  75-85px magasság
+- háttér elosztása 3:4 arányba (egyik oldal a játék másik a pokemon választás)
+
+
+színek: 
+
+- sárga-bőrszín keverék az háttér		(NavajoWhite 	#FFDEAD)
+- háttér belső része a rendes háttérhez viszonyítva kicsit sötétebb szín
+- felső bar rész piros-rózsaszín keverék	(LightCoral 	#F08080)
+
+játék lezajlása:
+
+- játkékosnév megadás (nem kötelező)
+- pokemon kiválasztása (READY GOMB indításhoz)
+- harc automatikus a kiválasztott kártya megjelenítése a playernek és a pokemon nevének illetve a karakter leírásának a kiírása
+
+
+
+
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	
+
+A leírás szerint teljes átváltoztatást kellet alkalmazni mert bármivel próbálkoztam nem tudtam megoldani 
+
+- a játékosnév sikeres lett
+- az életet chatgpt segítette
+- nem lett görgethető körönként 6 pokemon lesz ahogy vége a játéknak frissíteni kell az  oldalt új játékhoz
+- a terv rajz szerint a játékonév a játék közbe lett volna de a későbiekben meggondoltam magam arra a döntésre jutottam hogy jobban nézne ki az oldal elején
+
+napi 30 percet dolgoztam rajta amit hibának mutatott azt a chatgpt oldta meg (healt bar, a randomizál pokemonok minden körben, játékos név elmentése eltárolása és felhasználása a játékon belül)

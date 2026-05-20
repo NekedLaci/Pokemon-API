@@ -1,0 +1,87 @@
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>PokéClash</title>
+<script src="script.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+<link rel="icon" href="pikapika.gif">
+</head>
+
+<body>
+
+<div class="header">
+  <img src="pikapika.gif" id="mini_icon">
+  <h1 class="title">PokéClash</h1>
+</div>
+
+<!-- MENU -->
+<div class="content" id="menu">
+  <img src="pikarun.gif">
+  <h2>⚡ Üdv a harcmezőn! ⚡</h2>
+
+
+  <div class="players">
+    <input type="text" id="player1Name" placeholder="1. Player neve">
+    <input type="text" id="player2Name" placeholder="2. Player neve">
+  </div>
+
+  <button class="start-btn" onclick="startGame()">Start Game</button>
+</div>
+
+<!-- GAME -->
+<div class="game" id="game">
+
+  <!-- BAL OLDAL -->
+  <div class="battle-side">
+
+    <div class="player-box">
+      <h2 id="p1Name">Player 1</h2>
+
+      <div class="pokemon-card big-card" id="player1Card">
+        <img id="p1Image">
+        <h3 id="p1Pokemon"></h3>
+
+        <div class="health-container">
+          <div class="health-bar" id="p1HealthBar"></div>
+        </div>
+
+        <p id="p1HP"></p>
+        <p id="p1Attack"></p>
+      </div>
+    </div>
+
+    <div class="vs">VS</div>
+
+    <div class="player-box">
+      <h2 id="p2Name">Player 2</h2>
+
+      <div class="pokemon-card big-card" id="player2Card">
+        <img id="p2Image">
+        <h3 id="p2Pokemon"></h3>
+
+        <div class="health-container">
+          <div class="health-bar" id="p2HealthBar"></div>
+        </div>
+
+        <p id="p2HP"></p>
+        <p id="p2Attack"></p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- JOBB OLDAL -->
+  <div class="selection-panel">
+    <h2>Válassz Pokémont</h2>
+
+    <div class="cards" id="pokemonCards"></div>
+
+    <button class="attack-btn" onclick="attack()">TÁMADÁS</button>
+
+    <h2 id="winner"></h2>
+  </div>
+
+</div>
+```
